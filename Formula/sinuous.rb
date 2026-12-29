@@ -5,23 +5,23 @@ class Sinuous < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/abusch/sinuous/releases/download/v0.6.0/sinuous-aarch64-apple-darwin.tar.gz"
-      sha256 "e96e3b6b19bf8d3ae4dfb4493a63da53285f70dd2fba7989a2d7ad75a732614c"
+      url "https://github.com/abusch/sinuous/releases/download/v0.6.1/sinuous-aarch64-apple-darwin.tar.gz"
+      sha256 "72b495c66a7b9faacb69beb53340ab0d3a01bb2221c1a91683380a2041553c5b"
     end
     on_intel do
-      url "https://github.com/abusch/sinuous/releases/download/v0.6.0/sinuous-x86_64-apple-darwin.tar.gz"
-      sha256 "f101afbea09f4911dc6c9eab6393b46dcada4a6a3aa3a33959cad667f322a4ce"
+      url "https://github.com/abusch/sinuous/releases/download/v0.6.1/sinuous-x86_64-apple-darwin.tar.gz"
+      sha256 "00d2af347ddbe960f6628cb5b5f5c4f151c56430a817039c477a8ebaecb9d138"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/abusch/sinuous/releases/download/v0.6.0/sinuous-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "00025b0dfd13de700b4b15324cad72b30e64c2864a43354996ca460d02729660"
+      url "https://github.com/abusch/sinuous/releases/download/v0.6.1/sinuous-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b7e949c22e12d7da875d074f3ff28e8fa312e47025d85f94906dda11c6d25372"
     end
     on_intel do
-      url "https://github.com/abusch/sinuous/releases/download/v0.6.0/sinuous-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8883ab78044c518c00271df54753fe4e216718b12bd81d39146d64f1546b1825"
+      url "https://github.com/abusch/sinuous/releases/download/v0.6.1/sinuous-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "92488f390b9c22e57b2d22df012b2168d155af670affdfed9212123f66dd7593"
     end
   end
 
